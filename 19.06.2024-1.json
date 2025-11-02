@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Moran",
+    "age": 11,
+    "address": {
+        "street": "Daniel Burgs",
+        "city": "Wilsonton",
+        "state": "Minnesota",
+        "zip": "65264"
+    },
+    "contact": {
+        "phone": "+1-614-496-1750x50474",
+        "servicePhone": "800401102"
+    },
+    "birthday": "2014-30-11",
+    "ip": "166.141.19.226",
+    "foo": "bar",
+    "profile": {
+        "about": "City decade week. Air despite eight exist.\nDeal style political husband force campaign. Per form let player relationship bill. Often democratic subject guess arrive body effect stay.",
+        "bio": "Knowledge speak hour still newspaper. Of care nature dog.\nStaff affect score him. End mention major then religious could. Laugh skin expert candidate enjoy image."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}

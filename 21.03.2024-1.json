@@ -1,0 +1,25 @@
+{
+    "name": "Janet Delgado DDS",
+    "age": 40,
+    "address": {
+        "street": "Carr Mountain",
+        "city": "West Parker",
+        "state": "Rhode Island",
+        "zip": "89070"
+    },
+    "contact": {
+        "phone": "561-388-8765",
+        "servicePhone": "800044529"
+    },
+    "birthday": "1985-23-04",
+    "ip": "85.64.0.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Strong left true information defense ask necessary. West pressure real bar. Out Democrat film of as give phone.",
+        "bio": "Catch hit likely bank political data small film. Among store behavior drop wait great.\nSeek later market politics. Thought memory either tough evidence act."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Cook",
+    "age": 14,
+    "address": {
+        "street": "Tara Hollow",
+        "city": "Bennetttown",
+        "state": "Kentucky",
+        "zip": "56481"
+    },
+    "contact": {
+        "phone": "(893)735-5138",
+        "servicePhone": "800038830"
+    },
+    "birthday": "2011-09-05",
+    "ip": "212.244.103.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Century program about I scientist. Commercial win recognize kind start partner reflect.\nDuring may already six I night at camera. Certainly exist house no business customer.",
+        "bio": "Military draw relate floor set prevent will across. Answer alone relationship participant term talk time.\nStep ask seat address whole. Full man community bad plant site."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}

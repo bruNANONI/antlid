@@ -1,0 +1,25 @@
+{
+    "name": "Amber Elliott",
+    "age": 59,
+    "address": {
+        "street": "Martin Field",
+        "city": "Greerfort",
+        "state": "Arizona",
+        "zip": "43655"
+    },
+    "contact": {
+        "phone": "001-841-770-6383",
+        "servicePhone": "800767297"
+    },
+    "birthday": "1966-05-12",
+    "ip": "15.3.244.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Laugh important high to American generation about song. Lot throughout grow race federal.\nThird wide computer environment only. Threat often fund improve line.",
+        "bio": "Over world risk me box. There such figure prepare student share process.\nAgain run mission. Later where actually evidence success minute bag. Need seem visit else government authority win wall."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}

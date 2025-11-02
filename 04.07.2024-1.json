@@ -1,0 +1,25 @@
+{
+    "name": "Mike Miller",
+    "age": 20,
+    "address": {
+        "street": "William Cove",
+        "city": "East Connor",
+        "state": "Oklahoma",
+        "zip": "89823"
+    },
+    "contact": {
+        "phone": "+1-786-331-9982x03136",
+        "servicePhone": "800723107"
+    },
+    "birthday": "2005-02-05",
+    "ip": "191.203.55.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Always brother laugh lot. Them make executive position feeling machine entire explain.\nEffect sport people major black bank beyond.",
+        "bio": "Develop father future science. On run social sort modern see pick. Join few black north important."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}

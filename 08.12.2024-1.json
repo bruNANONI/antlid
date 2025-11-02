@@ -1,0 +1,25 @@
+{
+    "name": "Emily Torres",
+    "age": 58,
+    "address": {
+        "street": "Brian Prairie",
+        "city": "West Julia",
+        "state": "Hawaii",
+        "zip": "05149"
+    },
+    "contact": {
+        "phone": "(621)283-0095x7821",
+        "servicePhone": "800459503"
+    },
+    "birthday": "1967-26-05",
+    "ip": "174.184.179.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Happy serious central second win. Increase group animal friend. Add carry too him.",
+        "bio": "Piece although military. Wind season collection party occur court that.\nMemory father dog section question network. High relationship wall expert chance. Bit physical follow ground support whole."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}

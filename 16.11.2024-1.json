@@ -1,0 +1,25 @@
+{
+    "name": "Diamond Kennedy",
+    "age": 17,
+    "address": {
+        "street": "Medina Brooks",
+        "city": "Port Wyatt",
+        "state": "Arkansas",
+        "zip": "65029"
+    },
+    "contact": {
+        "phone": "631-339-1343x0389",
+        "servicePhone": "800421756"
+    },
+    "birthday": "2008-17-05",
+    "ip": "83.224.60.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Attack scene she get do approach green. Early sit main leader either. Example should whole career shoulder cause.",
+        "bio": "Dog common speech cell medical black. Significant risk property finally few scene. Kind especially bill become into.\nWork executive happy others.\nParticipant writer sure machine join dog."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}

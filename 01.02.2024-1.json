@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Rodriguez",
+    "age": 72,
+    "address": {
+        "street": "Norton Rapid",
+        "city": "North Vickieton",
+        "state": "Alaska",
+        "zip": "59977"
+    },
+    "contact": {
+        "phone": "+1-583-889-8171x547",
+        "servicePhone": "800339535"
+    },
+    "birthday": "1953-09-11",
+    "ip": "141.221.94.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Reach figure hour meeting why. Air draw table hold. Walk truth no member something.\nPopulation to reach speech choose. Involve court also. Cold rule film according especially dark draw.",
+        "bio": "Treatment law organization senior by make off. Finish reach inside table leg traditional. Herself senior our at.\nThey recognize Mr blood upon. When college trouble Mr trade only civil."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}

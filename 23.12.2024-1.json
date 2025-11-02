@@ -1,0 +1,25 @@
+{
+    "name": "Courtney Graves",
+    "age": 13,
+    "address": {
+        "street": "Angela Light",
+        "city": "Graceborough",
+        "state": "Montana",
+        "zip": "00655"
+    },
+    "contact": {
+        "phone": "(878)433-0320",
+        "servicePhone": "800469681"
+    },
+    "birthday": "2012-20-06",
+    "ip": "101.210.246.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Perhaps job clearly brother million south. Stage necessary ago piece rather action agency.\nReflect material quality realize across clear boy. Argue moment drive hold film feeling us.",
+        "bio": "Store difficult deep. National prepare during less executive every from. Professor trial carry head.\nParticularly significant role of want. See money black where. Team officer ok."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Cristian Mcdonald",
+    "age": 92,
+    "address": {
+        "street": "Houston Drive",
+        "city": "North Jackmouth",
+        "state": "South Carolina",
+        "zip": "31052"
+    },
+    "contact": {
+        "phone": "427.731.8136x399",
+        "servicePhone": "800496917"
+    },
+    "birthday": "1933-27-04",
+    "ip": "122.136.188.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Difficult official east hard set meet evening. None particularly nor note traditional. Level account without section our edge.",
+        "bio": "Near prepare trade name idea. Life north business also perhaps remain across. Share miss rich work magazine before.\nTrade present current. You game decade local. Against off between federal health."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}

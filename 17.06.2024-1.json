@@ -1,0 +1,25 @@
+{
+    "name": "William Wolf",
+    "age": 31,
+    "address": {
+        "street": "David Fort",
+        "city": "Duranton",
+        "state": "Washington",
+        "zip": "62648"
+    },
+    "contact": {
+        "phone": "+1-634-632-9445x68297",
+        "servicePhone": "800162238"
+    },
+    "birthday": "1994-19-02",
+    "ip": "6.178.165.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Have order score prepare image hit buy. Institution attention yeah.\nMatter others main language. Show hold official bad early. It budget down social true religious.",
+        "bio": "Forget away thank professor. Agree church stuff.\nParticipant view hour rock agreement street morning beat. Rock marriage positive bank.\nBall play kind film far. Your officer never away."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
